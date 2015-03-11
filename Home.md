@@ -1,4 +1,5 @@
 Welcome to the kordonnanceur wiki!
 
 Screenshoot:
-![](https://drive.google.com/a/gadz.org/#folders/0Bw-_oSeVnxudVUdRZGwyQktjSGs)
+![](https://raw.githubusercontent.com/matgou/kordonnanceur/master/docs/screenshoot/contextList.png)
+![](https://raw.githubusercontent.com/matgou/kordonnanceur/master/docs/screenshoot/contextList.png)
